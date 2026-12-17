@@ -11,15 +11,16 @@ description: |
   early PC compatibles, Sega Master System, Sinclair ZX80/ZX81 and
   ZX Spectrum, Tandy CoCo 1/2 and Thomson MO5/6.
 
-# kf6-core24-sdk appears to exist only for amd64 and arm64; this platform restriction
-# is implied by this project's dependencies.
+# kf6-core24-sdk previously existed for amd64 and arm64; its arm64 support was
+# withdrawn during the second half of 2026. So this Snap is currently limited
+# to x86-64.
 platforms:
   amd64:
     build-on: [amd64]
     build-for: [amd64]
-  arm64:
-    build-on: [arm64]
-    build-for: [arm64]
+#  arm64:
+#    build-on: [arm64]
+#    build-for: [arm64]
 
 apps:
   clock-signal:
@@ -37,7 +38,7 @@ package-repositories:
     url: http://origin.archive.neon.kde.org/user
     suites: [noble]
     components: [main]
-    architectures: [amd64, arm64]
+    architectures: [amd64]
     key-id: 444DABCF3667D0283F894EDDE6D4736255751E5D
 
 parts:
