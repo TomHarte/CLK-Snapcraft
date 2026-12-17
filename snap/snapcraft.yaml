@@ -54,3 +54,6 @@ parts:
       - libpulse-dev
       - libxkbcommon-dev
       - libduktape207
+      - libx11-dev
+    stage-packages:
+      - libx11
